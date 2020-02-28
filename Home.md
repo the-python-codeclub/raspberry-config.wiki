@@ -2,8 +2,8 @@
 Schrijf een leeg bestand met de naam ssh naar de root van de sd-kaart
 Kopieer onderstaande code en schrijf deze weg als `wpa_supplicant.conf` naar de root van sd  
 
-_ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev_  
-_update_config=1_  
+`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`  
+`update_config=1`  
 _country=US_  
 
 _network={_  
