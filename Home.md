@@ -6,9 +6,9 @@ _ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev_
 _update_config=1_  
 _country=US_  
 
-_network={  _
- _ssid="Bot-net"  _
-_}   _ 
+_network={_  
+_ssid="Bot-net"_  
+_}_  
 
 # updaten van de Raspberry PI firmware 
 sudo rpi-update  
