@@ -4,11 +4,11 @@ Kopieer onderstaande code en schrijf deze weg als `wpa_supplicant.conf` naar de 
 
 `ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`  
 `update_config=1`  
-_country=US_  
+`country=US`  
 
-_network={_  
-_  ssid="Bot-net"_  
-_}_  
+`network={`  
+`  ssid="Bot-net"`  
+`}`  
 
 # updaten van de Raspberry PI firmware 
 sudo rpi-update  
