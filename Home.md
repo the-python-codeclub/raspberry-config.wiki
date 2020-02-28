@@ -2,13 +2,13 @@
 Schrijf een leeg bestand met de naam ssh naar de root van de sd-kaart
 Kopieer onderstaande code en schrijf deze weg als wpa_supplicant.conf naar de root van sd
 
-`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-update_config=1
-country=US
+`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev  
+update_config=1  
+country=US  
 
-network={
- ssid="Bot-net"
-}`
+network={  
+ ssid="Bot-net"  
+}`  
 
 # updaten van de Raspberry PI firmware 
 sudo rpi-update  
