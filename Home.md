@@ -10,6 +10,10 @@ Kopieer onderstaande code en schrijf deze weg als `wpa_supplicant.conf` naar de 
 `  ssid="Bot-net"`  
 `}`  
 
+# software updaten
+sudo apt-get update  
+sudo apt-get upgrade  
+
 # updaten van de Raspberry PI firmware 
 sudo rpi-update  
 
