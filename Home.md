@@ -7,7 +7,7 @@ _update_config=1_
 _country=US_  
 
 _network={_  
-_ssid="Bot-net"_  
+_  ssid="Bot-net"_  
 _}_  
 
 # updaten van de Raspberry PI firmware 
