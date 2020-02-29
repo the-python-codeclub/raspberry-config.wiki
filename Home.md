@@ -7,7 +7,8 @@ Kopieer onderstaande code en schrijf deze weg als `wpa_supplicant.conf` naar de 
 `country=US`  
 
 `network={`  
-`  ssid="Bot-net"`  
+`  ssid="Netwerknaam"`
+`  psk="Wachtwoord"` <-- deze regel verwijderen als het netwerk geen wachtwoord heeft  
 `}`  
 
 # software updaten
@@ -19,5 +20,6 @@ sudo rpi-update
 
 # Gebruikers toevoegen
 
-sudo adduser $GEBRUIKER gpio
-sudo usermod -a -G gpio $GEBRUIKER
+sudo adduser $GEBRUIKER  
+sudo adduser $GEBRUIKER  
+
