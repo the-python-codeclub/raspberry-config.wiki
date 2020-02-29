@@ -13,7 +13,7 @@ Kopieer onderstaande code en schrijf deze weg als `wpa_supplicant.conf` naar de 
 
 # software updaten
 sudo apt-get update  
-sudo apt-get upgrade gpio  
+sudo apt-get upgrade  
 
 # updaten van de Raspberry PI firmware 
 sudo rpi-update  
@@ -21,5 +21,4 @@ sudo rpi-update
 # Gebruikers toevoegen
 
 sudo adduser $GEBRUIKER  
-sudo adduser $GEBRUIKER  
-
+sudo adduser $GEBRUIKER gpio  
