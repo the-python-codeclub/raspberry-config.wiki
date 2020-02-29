@@ -7,7 +7,7 @@ Kopieer onderstaande code en schrijf deze weg als `wpa_supplicant.conf` naar de 
 `country=US`  
 
 `network={`  
-`  ssid="Netwerknaam"`
+`  ssid="Netwerknaam"`  
 `  psk="Wachtwoord"` <-- deze regel verwijderen als het netwerk geen wachtwoord heeft  
 `}`  
 
